@@ -1,24 +1,138 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T02:59:47.552Z",
+  "generatedAt": "2026-12-06T02:36:32.726Z",
   "currentEpisode": 58,
   "latestCompletedEpisode": 57,
   "usgs": {
-    "issuedDate": "2026-12-04",
-    "issuedLabel": "Friday, December 4, 2026, 8:48 AM HST",
-    "episode": null,
+    "issuedDate": "2026-12-05",
+    "issuedLabel": "Saturday, December 5, 2026, 8:08 AM HST",
+    "episode": 58,
     "alertLevel": "ADVISORY",
     "aviationColor": "YELLOW",
-    "summary": "The Halemaʻumaʻu eruption at the summit of Kīlauea is paused following lava fountaining episode 57. Forecast models indicate the next episode is likely sometime between December 8 and 14, with December 9-10 most likely.",
+    "summary": "The Halemaʻumaʻu eruption at the summit of Kīlauea is paused following lava fountaining episode 57. Steady inflation continues and forecast models indicate episode 58 is likely sometime between December 7 and 13, with December 9-10 most likely.",
     "forecastWindow": {
-      "start": "2026-12-08",
-      "end": "2026-12-14",
-      "text": "between December 8 and 14"
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "text": "between December 7 and 13"
     },
     "sourceUrl": "https://www.usgs.gov/volcanoes/kilauea/volcano-updates"
   },
-  "model": null,
-  "recentForecasts": [],
+  "model": {
+    "mapDate": "2026-12-10",
+    "meanDate": "2026-12-10",
+    "ci50": [
+      "2026-12-08",
+      "2026-12-12"
+    ],
+    "ci95": [
+      "2026-12-03",
+      "2026-12-17"
+    ],
+    "observations": 1,
+    "parameters": {
+      "sigmaScale": 2,
+      "recencyStrength": 2,
+      "narrowStrength": 1.5,
+      "padDays": 7
+    },
+    "distribution": [
+      {
+        "date": "2026-11-30",
+        "probability": 0.00192906
+      },
+      {
+        "date": "2026-12-01",
+        "probability": 0.00418935
+      },
+      {
+        "date": "2026-12-02",
+        "probability": 0.00838482
+      },
+      {
+        "date": "2026-12-03",
+        "probability": 0.01546637
+      },
+      {
+        "date": "2026-12-04",
+        "probability": 0.0262924
+      },
+      {
+        "date": "2026-12-05",
+        "probability": 0.04119264
+      },
+      {
+        "date": "2026-12-06",
+        "probability": 0.05947801
+      },
+      {
+        "date": "2026-12-07",
+        "probability": 0.07914811
+      },
+      {
+        "date": "2026-12-08",
+        "probability": 0.0970671
+      },
+      {
+        "date": "2026-12-09",
+        "probability": 0.1097112
+      },
+      {
+        "date": "2026-12-10",
+        "probability": 0.11428186
+      },
+      {
+        "date": "2026-12-11",
+        "probability": 0.1097112
+      },
+      {
+        "date": "2026-12-12",
+        "probability": 0.0970671
+      },
+      {
+        "date": "2026-12-13",
+        "probability": 0.07914811
+      },
+      {
+        "date": "2026-12-14",
+        "probability": 0.05947801
+      },
+      {
+        "date": "2026-12-15",
+        "probability": 0.04119264
+      },
+      {
+        "date": "2026-12-16",
+        "probability": 0.0262924
+      },
+      {
+        "date": "2026-12-17",
+        "probability": 0.01546637
+      },
+      {
+        "date": "2026-12-18",
+        "probability": 0.00838482
+      },
+      {
+        "date": "2026-12-19",
+        "probability": 0.00418935
+      },
+      {
+        "date": "2026-12-20",
+        "probability": 0.00192906
+      }
+    ]
+  },
+  "recentForecasts": [
+    {
+      "episode": 58,
+      "issuedDate": "2026-12-05",
+      "windowStart": "2026-12-07",
+      "windowEnd": "2026-12-13",
+      "windowText": "between December 7 and 13",
+      "source": "USGS daily update",
+      "sourceUrl": "https://www.usgs.gov/volcanoes/kilauea/volcano-updates"
+    }
+  ],
   "previousEruptions": [
     {
       "episode": 57,
