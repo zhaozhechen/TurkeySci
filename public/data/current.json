@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T11:03:44.363Z",
+  "generatedAt": "2026-12-12T11:22:56.848Z",
   "currentEpisode": 58,
   "latestCompletedEpisode": 57,
   "usgs": {
-    "issuedDate": "2026-12-10",
-    "issuedLabel": "Thursday, December 10, 2026, 10:01 AM HST",
+    "issuedDate": "2026-12-11",
+    "issuedLabel": "Friday, December 11, 2026, 10:21 AM HST",
     "episode": 58,
     "alertLevel": "WATCH",
     "aviationColor": "ORANGE",
-    "summary": "Precursory activity for episode 58 began on December 8 and continues this morning. Forecast models indicate episode 58 is likely sometime between Dec. 10 and 12.",
+    "summary": "Precursory activity for episode 58 began on December 8 and continues this morning. Forecast models indicate episode 58 is likely sometime between Dec. 11 and 13.",
     "forecastWindow": {
-      "start": "2026-12-10",
-      "end": "2026-12-12",
-      "text": "between December 10 and 12"
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "text": "between December 11 and 13"
     },
     "sourceUrl": "https://www.usgs.gov/volcanoes/kilauea/volcano-updates"
   },
@@ -21,14 +21,14 @@
     "mapDate": "2026-12-11",
     "meanDate": "2026-12-11",
     "ci50": [
-      "2026-12-10",
+      "2026-12-11",
       "2026-12-11"
     ],
     "ci95": [
-      "2026-12-10",
+      "2026-12-11",
       "2026-12-11"
     ],
-    "observations": 6,
+    "observations": 7,
     "parameters": {
       "sigmaScale": 2,
       "recencyStrength": 2,
@@ -74,23 +74,23 @@
       },
       {
         "date": "2026-12-09",
-        "probability": 0.00054087
+        "probability": 2e-8
       },
       {
         "date": "2026-12-10",
-        "probability": 0.39375202
+        "probability": 0.0090232
       },
       {
         "date": "2026-12-11",
-        "probability": 0.60375721
+        "probability": 0.9676197
       },
       {
         "date": "2026-12-12",
-        "probability": 0.00194989
+        "probability": 0.02335696
       },
       {
         "date": "2026-12-13",
-        "probability": 1e-8
+        "probability": 1.3e-7
       },
       {
         "date": "2026-12-14",
@@ -125,12 +125,21 @@
   "recentForecasts": [
     {
       "episode": 58,
+      "issuedDate": "2026-12-11",
+      "windowStart": "2026-12-11",
+      "windowEnd": "2026-12-13",
+      "windowText": "between December 11 and 13",
+      "source": "USGS daily update",
+      "sourceUrl": "https://www.usgs.gov/volcanoes/kilauea/volcano-updates"
+    },
+    {
+      "episode": 58,
       "issuedDate": "2026-12-10",
       "windowStart": "2026-12-10",
       "windowEnd": "2026-12-12",
       "windowText": "between December 10 and 12",
-      "source": "USGS daily update",
-      "sourceUrl": "https://www.usgs.gov/volcanoes/kilauea/volcano-updates"
+      "source": "USGS HANS daily update archive",
+      "sourceUrl": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-10T18:13:40+00:00"
     },
     {
       "episode": 58,
