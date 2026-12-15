@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T09:14:16.241Z",
+  "updatedAt": "2026-12-15T15:35:40.165Z",
   "forecasts": [
     {
       "episode": 33,
@@ -3086,8 +3086,17 @@
       "windowStart": "2026-12-12",
       "windowEnd": "2026-12-15",
       "windowText": "between December 12 and 15",
-      "source": "USGS daily update",
-      "sourceUrl": "https://www.usgs.gov/volcanoes/kilauea/volcano-updates"
+      "source": "USGS HANS daily update archive",
+      "sourceUrl": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-12T18:12:14+00:00"
+    },
+    {
+      "episode": 58,
+      "issuedDate": "2026-12-13",
+      "windowStart": "2026-12-13",
+      "windowEnd": "2026-12-15",
+      "windowText": "between December 13 and 15",
+      "source": "USGS HANS daily update archive",
+      "sourceUrl": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-13T18:24:05+00:00"
     }
   ],
   "eruptions": [
