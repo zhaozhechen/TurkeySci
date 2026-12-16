@@ -1,21 +1,26 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T15:35:40.165Z",
+  "generatedAt": "2026-12-16T09:34:51.709Z",
   "currentEpisode": 59,
-  "latestCompletedEpisode": 57,
+  "latestCompletedEpisode": 58,
   "usgs": {
-    "issuedDate": "2026-12-14",
-    "issuedLabel": "Monday, December 14, 2026, 12:39 PM HST",
-    "episode": 59,
+    "issuedDate": "2026-12-15",
+    "issuedLabel": "Tuesday, December 15, 2026, 9:48 AM HST",
+    "episode": null,
     "alertLevel": "ADVISORY",
     "aviationColor": "YELLOW",
-    "summary": "The summit eruption of Kīlauea is paused after the end of episode 58 fountaining at 4:23 a.m. HST this morning. The onset of the next fountain episode is expected in the coming weeks, based on previous episodes.",
+    "summary": "The ongoing summit eruption of Kīlauea is paused after the end of episode 58 fountaining on December 14. Based on previous episodes and the current rate of inflation, the next fountain episode is expected to occur in the coming weeks.",
     "forecastWindow": null,
     "sourceUrl": "https://www.usgs.gov/volcanoes/kilauea/volcano-updates"
   },
   "model": null,
   "recentForecasts": [],
   "previousEruptions": [
+    {
+      "episode": 58,
+      "startDate": "2026-12-13",
+      "sourceUrl": "https://www.usgs.gov/volcanoes/kilauea/science/eruption-information"
+    },
     {
       "episode": 57,
       "startDate": "2026-11-23",
@@ -99,11 +104,6 @@
     {
       "episode": 41,
       "startDate": "2026-01-24",
-      "sourceUrl": "https://www.usgs.gov/volcanoes/kilauea/science/eruption-information"
-    },
-    {
-      "episode": 40,
-      "startDate": "2026-01-12",
       "sourceUrl": "https://www.usgs.gov/volcanoes/kilauea/science/eruption-information"
     }
   ],

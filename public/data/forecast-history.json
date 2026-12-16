@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T15:35:40.165Z",
+  "updatedAt": "2026-12-16T09:34:51.708Z",
   "forecasts": [
     {
       "episode": 33,
@@ -3383,6 +3383,11 @@
     {
       "episode": 57,
       "startDate": "2026-11-23",
+      "sourceUrl": "https://www.usgs.gov/volcanoes/kilauea/science/eruption-information"
+    },
+    {
+      "episode": 58,
+      "startDate": "2026-12-13",
       "sourceUrl": "https://www.usgs.gov/volcanoes/kilauea/science/eruption-information"
     }
   ]
