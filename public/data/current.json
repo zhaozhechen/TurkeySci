@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T01:52:58.526Z",
+  "generatedAt": "2026-12-18T00:54:52.288Z",
   "currentEpisode": 59,
   "latestCompletedEpisode": 58,
   "usgs": {
-    "issuedDate": "2026-12-16",
-    "issuedLabel": "Wednesday, December 16, 2026, 10:12 AM HST",
+    "issuedDate": "2026-12-17",
+    "issuedLabel": "Thursday, December 17, 2026, 8:49 AM HST",
     "episode": null,
     "alertLevel": "ADVISORY",
     "aviationColor": "YELLOW",
