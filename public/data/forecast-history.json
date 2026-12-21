@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T23:57:38.870Z",
+  "updatedAt": "2026-12-21T00:36:33.204Z",
   "forecasts": [
     {
       "episode": 33,
@@ -3110,6 +3110,15 @@
     {
       "episode": 59,
       "issuedDate": "2026-12-19",
+      "windowStart": "2026-12-26",
+      "windowEnd": "2027-01-05",
+      "windowText": "between December 26 and January 5",
+      "source": "USGS HANS daily update archive",
+      "sourceUrl": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-19T19:07:37+00:00"
+    },
+    {
+      "episode": 59,
+      "issuedDate": "2026-12-20",
       "windowStart": "2026-12-26",
       "windowEnd": "2027-01-05",
       "windowText": "between December 26 and January 5",
