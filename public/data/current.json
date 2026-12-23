@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T02:49:22.814Z",
+  "generatedAt": "2026-12-23T01:36:31.803Z",
   "currentEpisode": 59,
   "latestCompletedEpisode": 58,
   "usgs": {
-    "issuedDate": "2026-12-21",
-    "issuedLabel": "Monday, December 21, 2026, 9:52 AM HST",
+    "issuedDate": "2026-12-22",
+    "issuedLabel": "Tuesday, December 22, 2026, 10:09 AM HST",
     "episode": 59,
     "alertLevel": "ADVISORY",
     "aviationColor": "YELLOW",
-    "summary": "The ongoing summit eruption of Kīlauea is paused. Based on preliminary models, episode 59 is likely to occur between December 27 and January 5.",
+    "summary": "The ongoing summit eruption of Kīlauea is paused. Forecast models indicate episode 59 is likely to occur between December 27 and January 4.",
     "forecastWindow": {
       "start": "2026-12-27",
-      "end": "2027-01-05",
-      "text": "between December 27 and January 5"
+      "end": "2027-01-04",
+      "text": "between December 27 and January 4"
     },
     "sourceUrl": "https://www.usgs.gov/volcanoes/kilauea/volcano-updates"
   },
@@ -25,10 +25,10 @@
       "2027-01-01"
     ],
     "ci95": [
-      "2026-12-27",
-      "2027-01-04"
+      "2026-12-28",
+      "2027-01-03"
     ],
-    "observations": 4,
+    "observations": 5,
     "parameters": {
       "sigmaScale": 2,
       "recencyStrength": 2,
@@ -50,91 +50,91 @@
       },
       {
         "date": "2026-12-20",
-        "probability": 1e-8
+        "probability": 0
       },
       {
         "date": "2026-12-21",
-        "probability": 1.4e-7
+        "probability": 0
       },
       {
         "date": "2026-12-22",
-        "probability": 0.00000208
+        "probability": 0
       },
       {
         "date": "2026-12-23",
-        "probability": 0.00002385
+        "probability": 1.7e-7
       },
       {
         "date": "2026-12-24",
-        "probability": 0.00020471
+        "probability": 0.000005
       },
       {
         "date": "2026-12-25",
-        "probability": 0.00131591
+        "probability": 0.00009119
       },
       {
         "date": "2026-12-26",
-        "probability": 0.0063353
+        "probability": 0.00106184
       },
       {
         "date": "2026-12-27",
-        "probability": 0.02284311
+        "probability": 0.00788624
       },
       {
         "date": "2026-12-28",
-        "probability": 0.0616865
+        "probability": 0.03735836
       },
       {
         "date": "2026-12-29",
-        "probability": 0.12475905
+        "probability": 0.11287938
       },
       {
         "date": "2026-12-30",
-        "probability": 0.18897349
+        "probability": 0.21754567
       },
       {
         "date": "2026-12-31",
-        "probability": 0.21437624
+        "probability": 0.26742081
       },
       {
         "date": "2027-01-01",
-        "probability": 0.18213749
+        "probability": 0.20967609
       },
       {
         "date": "2027-01-02",
-        "probability": 0.11589614
+        "probability": 0.10486041
       },
       {
         "date": "2027-01-03",
-        "probability": 0.05523134
+        "probability": 0.033449
       },
       {
         "date": "2027-01-04",
-        "probability": 0.01971283
+        "probability": 0.00680556
       },
       {
         "date": "2027-01-05",
-        "probability": 0.00526938
+        "probability": 0.00088319
       },
       {
         "date": "2027-01-06",
-        "probability": 0.00105491
+        "probability": 0.00007311
       },
       {
         "date": "2027-01-07",
-        "probability": 0.00015817
+        "probability": 0.00000386
       },
       {
         "date": "2027-01-08",
-        "probability": 0.00001776
+        "probability": 1.3e-7
       },
       {
         "date": "2027-01-09",
-        "probability": 0.00000149
+        "probability": 0
       },
       {
         "date": "2027-01-10",
-        "probability": 9e-8
+        "probability": 0
       },
       {
         "date": "2027-01-11",
@@ -149,12 +149,21 @@
   "recentForecasts": [
     {
       "episode": 59,
+      "issuedDate": "2026-12-22",
+      "windowStart": "2026-12-27",
+      "windowEnd": "2027-01-04",
+      "windowText": "between December 27 and January 4",
+      "source": "USGS daily update",
+      "sourceUrl": "https://www.usgs.gov/volcanoes/kilauea/volcano-updates"
+    },
+    {
+      "episode": 59,
       "issuedDate": "2026-12-21",
       "windowStart": "2026-12-27",
       "windowEnd": "2027-01-05",
       "windowText": "between December 27 and January 5",
-      "source": "USGS daily update",
-      "sourceUrl": "https://www.usgs.gov/volcanoes/kilauea/volcano-updates"
+      "source": "USGS HANS daily update archive",
+      "sourceUrl": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-21T18:24:00+00:00"
     },
     {
       "episode": 59,
