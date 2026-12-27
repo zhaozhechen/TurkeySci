@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T01:36:30.274Z",
+  "generatedAt": "2026-12-27T00:59:29.715Z",
   "currentEpisode": 59,
   "latestCompletedEpisode": 58,
   "usgs": {
-    "issuedDate": "2026-12-24",
-    "issuedLabel": "Thursday, December 24, 2026, 9:22 AM HST",
+    "issuedDate": "2026-12-26",
+    "issuedLabel": "Saturday, December 26, 2026, 9:09 AM HST",
     "episode": 59,
     "alertLevel": "ADVISORY",
     "aviationColor": "YELLOW",
-    "summary": "The ongoing summit eruption of Kīlauea is paused. Forecast models indicate episode 59 is likely to occur between December 26 and January 2.",
+    "summary": "The ongoing summit eruption of Kīlauea is paused. Forecast models indicate episode 59 is likely to occur between December 27 and January 2.",
     "forecastWindow": {
-      "start": "2026-12-26",
+      "start": "2026-12-27",
       "end": "2027-01-02",
-      "text": "between December 26 and January 2"
+      "text": "between December 27 and January 2"
     },
     "sourceUrl": "https://www.usgs.gov/volcanoes/kilauea/volcano-updates"
   },
@@ -28,7 +28,7 @@
       "2026-12-28",
       "2027-01-01"
     ],
-    "observations": 7,
+    "observations": 9,
     "parameters": {
       "sigmaScale": 2,
       "recencyStrength": 2,
@@ -66,55 +66,55 @@
       },
       {
         "date": "2026-12-24",
-        "probability": 5.1e-7
+        "probability": 0
       },
       {
         "date": "2026-12-25",
-        "probability": 0.00003628
+        "probability": 1e-7
       },
       {
         "date": "2026-12-26",
-        "probability": 0.00115351
+        "probability": 0.00002718
       },
       {
         "date": "2026-12-27",
-        "probability": 0.01628473
+        "probability": 0.00209455
       },
       {
         "date": "2026-12-28",
-        "probability": 0.10208459
+        "probability": 0.04496511
       },
       {
         "date": "2026-12-29",
-        "probability": 0.2841572
+        "probability": 0.2689281
       },
       {
         "date": "2026-12-30",
-        "probability": 0.3512174
+        "probability": 0.4480964
       },
       {
         "date": "2026-12-31",
-        "probability": 0.19275794
+        "probability": 0.20800871
       },
       {
         "date": "2027-01-01",
-        "probability": 0.04697507
+        "probability": 0.02690087
       },
       {
         "date": "2027-01-02",
-        "probability": 0.00508325
+        "probability": 0.00096923
       },
       {
         "date": "2027-01-03",
-        "probability": 0.00024425
+        "probability": 0.00000973
       },
       {
         "date": "2027-01-04",
-        "probability": 0.00000521
+        "probability": 3e-8
       },
       {
         "date": "2027-01-05",
-        "probability": 5e-8
+        "probability": 0
       },
       {
         "date": "2027-01-06",
@@ -149,12 +149,30 @@
   "recentForecasts": [
     {
       "episode": 59,
+      "issuedDate": "2026-12-26",
+      "windowStart": "2026-12-27",
+      "windowEnd": "2027-01-02",
+      "windowText": "between December 27 and January 2",
+      "source": "USGS daily update",
+      "sourceUrl": "https://www.usgs.gov/volcanoes/kilauea/volcano-updates"
+    },
+    {
+      "episode": 59,
+      "issuedDate": "2026-12-25",
+      "windowStart": "2026-12-27",
+      "windowEnd": "2027-01-02",
+      "windowText": "between December 27 and January 2",
+      "source": "USGS HANS daily update archive",
+      "sourceUrl": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-25T18:47:37+00:00"
+    },
+    {
+      "episode": 59,
       "issuedDate": "2026-12-24",
       "windowStart": "2026-12-26",
       "windowEnd": "2027-01-02",
       "windowText": "between December 26 and January 2",
-      "source": "USGS daily update",
-      "sourceUrl": "https://www.usgs.gov/volcanoes/kilauea/volcano-updates"
+      "source": "USGS HANS daily update archive",
+      "sourceUrl": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-24T18:45:07+00:00"
     },
     {
       "episode": 59,
